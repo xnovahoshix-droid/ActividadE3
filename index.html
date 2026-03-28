@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Cifrado AES y RSA</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Cifrado AES y RSA</h1>
+
+    <h3>Mensaje en claro:</h3>
+    <textarea id="mensaje"></textarea><br>
+    <button onclick="cifrar()">Cifrar</button>
+    <button onclick="descifrar()">Descifrar</button>
+
+    <h3>Mensaje cifrado (AES)</h3>
+    <textarea id="mensajeCifrado" readonly></textarea>
+
+    <h3>Clave AES cifrada (RSA)</h3>
+    <textarea id="claveCifrada" readonly></textarea>
+
+    <script src="script.js"></script>
+</body>
+</html>
